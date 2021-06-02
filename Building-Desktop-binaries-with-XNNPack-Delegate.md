@@ -27,7 +27,7 @@ The exact output library name is platform dependent:
 
 Rename it to:
 - Linux: `libtensorflowlite_c-linux.so`
-- Mac: `libtensorflowlite_c-macos.dylib`
+- Mac: `libtensorflowlite_c-mac.dylib`
 - Windows: `libtensorflowlite_c-windows.dll`
 
 Place the renamed binary in `<your-project-root>/blobs/`
