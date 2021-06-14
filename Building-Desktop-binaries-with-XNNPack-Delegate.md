@@ -1,3 +1,12 @@
+### Examples with Desktop Support
+
+- [Text Classification App](https://github.com/am15h/tflite_flutter_plugin/tree/master/example)
+- [PlaneStrike Flutter](https://github.com/windmaple/planestrike_flutter) by [@windmaple](https://github.com/windmaple)
+
+-------------------
+
+# Instructions to build desktop binaries
+
 ### Clone the TensorFlow repository
 
 ```
